@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: MCP-Server
+  ai:
+    mcp:
+      server:
+        name: ai-mcp-server
+        version: 1.0.0-SNAPSHOT
+        type: SYNC
+        protocol: STREAMABLE
+
+server:
+  port: 8080
